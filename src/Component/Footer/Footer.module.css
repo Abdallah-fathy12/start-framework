@@ -1,0 +1,20 @@
+
+.footerCom {
+    background-color: #2C3E50;
+    color: white;
+}
+.icons  {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.footerCopy {
+    background-color: #1A252F;
+    
+}
